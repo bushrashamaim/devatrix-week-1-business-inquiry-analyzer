@@ -1,0 +1,13 @@
+inquiry_id,service,project_type,budget,currency,deadline,summary
+13,Web Development,Landing Page,800,USD,2 weeks,Landing page for a startup
+14,AI Development,AI Chatbot,,,,"AI chatbot with unspecified features and budget"
+15,Web Development,E-commerce Store,1200,GBP,30 days,E-commerce store development
+16,Data Analytics,Data Analysis Dashboard,700,USD,,Dashboard for company data analysis
+17,Web Development,Website and Mobile App,5000,USD,,Website and mobile app for healthcare business
+18,Marketing Automation,Email Marketing System,,,,"Automated email marketing system with price not decided"
+19,AI Development,Face Recognition Attendance System,300000,PKR,2 months,Face recognition based attendance system
+20,Web Development,Website Redesign,,,,"Redesign of existing business website with no budget decided"
+21,AI Development,Customer Review Analysis,1500,EUR,,AI solution for analyzing customer reviews
+22,Web Development,Salon Booking Website,,,15 days,Booking website for a salon
+23,Software Development,Inventory Management System,2500,USD,Flexible,Inventory management system with flexible delivery time
+24,Software Development,,, ,,"Business software development with requirements not yet decided"

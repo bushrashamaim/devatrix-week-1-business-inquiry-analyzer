@@ -1,0 +1,3 @@
+Approach,Total Records,Successful Outputs,Valid Output Rate (%),Average Field Correctness (%),Average Latency (seconds)
+simple,12,10,83.33,46.67,6.11
+schema,12,7,58.33,36.67,16.75

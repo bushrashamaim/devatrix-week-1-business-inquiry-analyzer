@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Environment Variables
+.env
+
+# Generated Output Files
+outputs/*.json
+outputs/*.csv
+
+# Keep evaluation results for submission
+!outputs/evaluation_results.csv
+!outputs/comparison_results.csv
+
+# Keep Git placeholder
+!outputs/.gitkeep

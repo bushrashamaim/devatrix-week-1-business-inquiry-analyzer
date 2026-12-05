@@ -1,0 +1,25 @@
+inquiry_id,approach,split,valid_json,field_correctness,latency_seconds,failure_reason
+13,simple,evaluation,True,60.0,6.66,
+14,simple,evaluation,True,60.0,4.75,
+15,simple,evaluation,True,60.0,4.33,
+16,simple,evaluation,True,60.0,11.81,
+17,simple,evaluation,True,40.0,5.58,
+18,simple,evaluation,False,0.0,1.97,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+19,simple,evaluation,True,60.0,6.79,
+20,simple,evaluation,False,0.0,4.47,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+21,simple,evaluation,True,60.0,7.81,
+22,simple,evaluation,True,60.0,7.06,
+23,simple,evaluation,True,40.0,7.13,
+24,simple,evaluation,True,60.0,4.99,
+13,schema,evaluation,True,60.0,87.97,
+14,schema,evaluation,True,60.0,69.01,
+15,schema,evaluation,False,0.0,1.88,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+16,schema,evaluation,True,60.0,5.51,
+17,schema,evaluation,True,60.0,8.31,
+18,schema,evaluation,False,0.0,3.01,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+19,schema,evaluation,True,60.0,16.98,
+20,schema,evaluation,False,0.0,2.2,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+21,schema,evaluation,False,0.0,1.34,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+22,schema,evaluation,False,0.0,0.76,"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 21h53m15.29050085s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '78795s'}]}}"
+23,schema,evaluation,True,80.0,2.38,
+24,schema,evaluation,True,60.0,1.66,

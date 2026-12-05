@@ -1,0 +1,25 @@
+inquiry_id,inquiry_text,split
+1,"I need a modern website for my clothing store. My budget is $1500 and I need it within 3 weeks.",development
+2,"We want an AI chatbot for our customer support. Budget is 500000 PKR. Can you deliver in one month?",development
+3,"Looking for a mobile app for food delivery. Budget is around 2000 USD.",development
+4,"I need an e-commerce website for my business.",development
+5,"Can you develop an AI-powered recommendation system? Our budget is 3000 EUR and deadline is 45 days.",development
+6,"We need a simple portfolio website. Budget is 50000 PKR. No specific deadline.",development
+7,"I want a CRM system for managing customers. Budget is 10000 dollars.",development
+8,"Please create a website for my restaurant. Need it urgently, preferably in 10 days.",development
+9,"We are interested in a machine learning solution for sales prediction. Budget is 2500 USD.",development
+10,"Need a mobile application for online shopping. We can spend 400000 PKR.",development
+11,"I want something related to AI for my company. Please contact me.",development
+12,"Build a school management system with student records and attendance. Budget is 150000 PKR.",development
+13,"We need a landing page for our startup. Budget is $800. Delivery in 2 weeks.",evaluation
+14,"I want an AI chatbot but I am not sure about the features or budget.",evaluation
+15,"Can you make an e-commerce store? Our budget is 1200 GBP and we need it in 30 days.",evaluation
+16,"Looking for a data analysis dashboard for our company. Budget is 700 USD.",evaluation
+17,"We need a website and mobile app for our healthcare business. Budget is 5000 dollars.",evaluation
+18,"I need an automated email marketing system. Please suggest the price.",evaluation
+19,"Develop a face recognition attendance system. Budget is 300000 PKR. Deadline is 2 months.",evaluation
+20,"We want to redesign our existing business website. No budget decided yet.",evaluation
+21,"Need an AI solution for analyzing customer reviews. Budget is 1500 EUR.",evaluation
+22,"I want a booking website for my salon. Can you complete it within 15 days?",evaluation
+23,"We need a complete inventory management system. Budget is 2500 USD. Delivery time is flexible.",evaluation
+24,"I am interested in software development for my business but I have not decided what I need.",evaluation
